@@ -45,6 +45,8 @@ npx serve .
 
 ## 在线演示
 
+- GitHub Pages 网址：https://bruce-li-cell.github.io/polysense/
+- GitHub 仓库：https://github.com/Bruce-Li-cell/polysense
 - WorkBuddy 在线链接：https://polysense-learner.app.workbuddy.host/?sharecode=6VLJ5PHD7K
 
 ## 目录结构
